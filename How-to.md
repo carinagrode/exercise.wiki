@@ -9,3 +9,14 @@
 ## Bullets
 
 * Put an asterisk * in front of a bullet
+
+## Code
+
+* Wrap code blocks in ``` up and down
+* You can specify the language after the first ``` for syntax highlighting
+
+```javascript
+    function add(num1, num2) {
+       return num1 + num2;
+    }
+```
