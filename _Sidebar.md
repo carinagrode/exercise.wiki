@@ -1,3 +1,1 @@
-# Bio
-
-Was ist mit Sidebar gemeint? Das da Bilder und Texte an der Seite stehen?
+This is some more information about my site.
